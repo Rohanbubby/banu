@@ -1,0 +1,2 @@
+# banu
+gpt tumkur
